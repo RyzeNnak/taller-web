@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduGestión - Asistencia y Notas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>EduGestión Institucional</h1>
+        <p>Panel del Docente</p>
+    </header>
+
+    <main class="contenedor">
+        <div class="tabs">
+            <button class="tab-btn activo" onclick="cambiarPestana('asistencia')">Registro de Asistencia</button>
+            <button class="tab-btn" onclick="cambiarPestana('notas')">Registro de Notas</button>
+        </div>
+
+        <section id="sec-asistencia" class="panel activo">
+            <h2>Asistencia del Día</h2>
+            <input type="date" id="fecha-asistencia" class="input-fecha">
+            <table class="tabla-datos">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Estudiante</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-asistencia">
+                    </tbody>
+            </table>
+            <button class="btn-guardar" onclick="guardarAsistencia()">Guardar Asistencia</button>
+        </section>
+
+        <section id="sec-notas" class="panel">
+            <h2>Calificaciones del Periodo</h2>
+            <table class="tabla-datos">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Estudiante</th>
+                        <th>Nota 1 (30%)</th>
+                        <th>Nota 2 (30%)</th>
+                        <th>Proyecto (40%)</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-notas">
+                    </tbody>
+            </table>
+            <button class="btn-guardar" onclick="guardarNotas()">Guardar Notas</button>
+        </section>
+    </main>
+
+    <script src="var.js"></script>
+</body>
+</html>

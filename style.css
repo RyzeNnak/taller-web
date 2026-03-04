@@ -1,0 +1,114 @@
+:root {
+    --color-primario: #2c3e50;
+    --color-secundario: #3498db;
+    --color-fondo: #f4f7f6;
+    --color-texto: #333;
+    --borde: #e0e0e0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 { margin: 0; font-size: 24px; }
+header p { margin: 5px 0 0; font-size: 14px; opacity: 0.8; }
+
+.contenedor {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Estilos de las pestañas */
+.tabs {
+    display: flex;
+    border-bottom: 2px solid var(--borde);
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #7f8c8d;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tab-btn:hover { color: var(--color-primario); }
+
+.tab-btn.activo {
+    color: var(--color-secundario);
+    border-bottom: 3px solid var(--color-secundario);
+}
+
+/* Paneles */
+.panel { display: none; }
+.panel.activo { display: block; }
+
+/* Formularios y Tablas */
+.input-fecha {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+}
+
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabla-datos th, .tabla-datos td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--borde);
+}
+
+.tabla-datos th {
+    background-color: #f9f9f9;
+    color: var(--color-primario);
+}
+
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+}
+
+.btn-guardar {
+    background-color: var(--color-secundario);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    float: right;
+}
+
+.btn-guardar:hover { background-color: #2980b9; }
